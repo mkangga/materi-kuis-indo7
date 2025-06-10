@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Bahasa Indonesia Kelas VII</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-book"></i>
+                <span>Bahasa Indonesia VII</span>
+            </div>
+            <div class="nav-controls">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Cari materi...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <button id="themeToggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <h1>Selamat Datang di Pembelajaran Bahasa Indonesia Kelas VII!</h1>
+                <p>Mari belajar bersama dengan cara yang menyenangkan dan mudah dipahami</p>
+                <div class="progress-overview">
+                    <h3>Progress Belajarmu</h3>
+                    <div class="progress-stats">
+                        <div class="stat-card">
+                            <i class="fas fa-book-open"></i>
+                            <h4 id="completedChapters">0</h4>
+                            <p>Bab Selesai</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-trophy"></i>
+                            <h4 id="quizScore">0</h4>
+                            <p>Nilai Kuis</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-clock"></i>
+                            <h4 id="studyTime">0</h4>
+                            <p>Jam Belajar</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chapters-grid">
+                <div class="chapter-card" onclick="showSection('chapter1')">
+                    <div class="chapter-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Bab 1: Jelajah Nusantara</h3>
+                    <p>Belajar tentang teks deskripsi dengan menjelajahi keindahan Indonesia</p>
+                    <div class="chapter-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-chapter1"></div>
+                        </div>
+                        <span id="percent-chapter1">0%</span>
+                    </div>
+                </div>
+
+                <div class="chapter-card" onclick="showSection('chapter2')">
+                    <div class="chapter-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3>Bab 2: Berkelana di Dunia Imajinasi</h3>
+                    <p>Mengenal puisi rakyat dan cerita fantasi yang menarik</p>
+                    <div class="chapter-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-chapter2"></div>
+                        </div>
+                        <span id="percent-chapter2">0%</span>
+                    </div>
+                </div>
+
+                <div class="chapter-card" onclick="showSection('chapter3')">
+                    <div class="chapter-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Bab 3: Hal yang Baik bagi Tubuh</h3>
+                    <p>Memahami teks prosedur untuk hidup sehat dan bugar</p>
+                    <div class="chapter-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-chapter3"></div>
+                        </div>
+                        <span id="percent-chapter3">0%</span>
+                    </div>
+                </div>
+
+                <div class="chapter-card quiz-card" onclick="showSection('quiz')">
+                    <div class="chapter-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h3>Kuis Evaluasi</h3>
+                    <p>Uji pemahamanmu dengan 20 soal yang menarik</p>
+                    <div class="quiz-status">
+                        <span id="quiz-status">Belum Dikerjakan</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 1: Teks Deskripsi -->
+        <section id="chapter1" class="section">
+            <div class="chapter-header">
+                <button class="back-btn" onclick="showSection('home')">
+                    <i class="fas fa-arrow-left"></i> Kembali
+                </button>
+                <h1>Bab 1: Jelajah Nusantara - Teks Deskripsi</h1>
+            </div>
+
+            <div class="learning-content">
+                <!-- Pengantar -->
+                <div class="content-section" id="desc-intro">
+                    <h2><i class="fas fa-play-circle"></i> Pengantar</h2>
+                    <div class="content-box">
+                        <p>Halo teman-teman! Pernahkah kalian berkunjung ke tempat wisata yang indah? Bagaimana cara kalian menceritakan keindahan tempat itu kepada teman? Nah, di bab ini kita akan belajar cara menggambarkan sesuatu dengan kata-kata yang indah dan jelas melalui <strong>teks deskripsi</strong>!</p>
+                        
+                        <div class="interactive-element">
+                            <div class="image-gallery">
+                                <div class="gallery-item">
+                                    <div class="image-placeholder">🏔️</div>
+                                    <p>Gunung Papandayan</p>
+                                </div>
+                                <div class="gallery-item">
+                                    <div class="image-placeholder">🌅</div>
+                                    <p>Pantan Terong</p>
+                                </div>
+                                <div class="gallery-item">
+                                    <div class="image-placeholder">🏞️</div>
+                                    <p>Green Canyon</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pengertian -->
+                <div class="content-section" id="desc-definition">
+                    <h2><i class="fas fa-lightbulb"></i> Apa itu Teks Deskripsi?</h2>
+                    <div class="content-box">
+                        <div class="definition-card">
+                            <h3>🎯 Definisi</h3>
+                            <p><strong>Teks deskripsi</strong> adalah teks yang melukiskan sesuatu sesuai dengan keadaan sebenarnya sehingga pembaca dapat melihat, mendengar, mencium, dan merasakan apa yang dilukiskan sesuai dengan citra penulisnya.</p>
+                        </div>
+
+                        <div class="characteristics">
+                            <h3>✨ Ciri-ciri Teks Deskripsi:</h3>
+                            <div class="char-grid">
+                                <div class="char-item">
+                                    <i class="fas fa-eye"></i>
+                                    <h4>Melibatkan Panca Indra</h4>
+                                    <p>Menggambarkan objek dengan detail yang bisa dirasakan</p>
+                                </div>
+                                <div class="char-item">
+                                    <i class="fas fa-paint-brush"></i>
+                                    <h4>Melukiskan Objek</h4>
+                                    <p>Menggambarkan benda, tempat, atau suasana tertentu</p>
+                                </div>
+                                <div class="char-item">
+                                    <i class="fas fa-heart"></i>
+                                    <h4>Membuat Pembaca Terbawa</h4>
+                                    <p>Pembaca seolah-olah merasakan sendiri objek yang dideskripsikan</p>
+                                </div>
+                                <div class="char-item">
+                                    <i class="fas fa-search"></i>
+                                    <h4>Detail dan Terperinci</h4>
+                                    <p>Menjelaskan ciri-ciri seperti warna, ukuran, bentuk secara detail</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Unsur Kebahasaan -->
+                <div class="content-section" id="desc-language">
+                    <h2><i class="fas fa-cogs"></i> Unsur Kebahasaan Teks Deskripsi</h2>
+                    <div class="content-box">
+                        <div class="language-elements">
+                            <div class="element-card">
+                                <h3>1. Kata Konkret</h3>
+                                <p>Kata yang mudah diserap panca indra</p>
+                                <div class="examples">
+                                    <span class="example">meja</span>
+                                    <span class="example">buku</span>
+                                    <span class="example">bunga</span>
+                                    <span class="example">gunung</span>
+                                </div>
+                            </div>
+
+                            <div class="element-card">
+                                <h3>2. Kalimat Perincian</h3>
+                                <p>Kalimat yang menguraikan objek sampai ke bagian terkecil</p>
+                                <div class="example-box">
+                                    <p><em>"Bulunya hitam gelap dan lebat. Meski bulu dari samping wajah sampai bawah telinganya putih seperti uban, ia masih muda."</em></p>
+                                </div>
+                            </div>
+
+                            <div class="element-card">
+                                <h3>3. Majas Personifikasi</h3>
+                                <p>Gaya bahasa yang mengumpamakan benda mati seolah-olah hidup</p>
+                                <div class="example-box">
+                                    <p><em>"Angin yang bertiup memainkan rambut dan berputar di sekeliling tubuh"</em></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="interactive-exercise">
+                            <h3>🎮 Latihan Interaktif</h3>
+                            <p>Klik kata-kata yang termasuk kata konkret!</p>
+                            <div class="word-game">
+                                <span class="word" data-type="concrete">pohon</span>
+                                <span class="word" data-type="abstract">kebahagiaan</span>
+                                <span class="word" data-type="concrete">kucing</span>
+                                <span class="word" data-type="abstract">cinta</span>
+                                <span class="word" data-type="concrete">bunga</span>
+                                <span class="word" data-type="abstract">kesedihan</span>
+                            </div>
+                            <div class="game-feedback" id="wordGameFeedback"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contoh -->
+                <div class="content-section" id="desc-examples">
+                    <h2><i class="fas fa-file-alt"></i> Contoh Teks Deskripsi</h2>
+                    <div class="content-box">
+                        <div class="example-text">
+                            <h3>Pantan Terong yang Instagramable</h3>
+                            <div class="text-content">
+                                <p>Pantan Terong adalah nama tempat wisata yang sedang populer di Kota Takengon. Akhirnya, aku menginjakkan kaki juga di sini. Kalau kalian berkunjung ke Aceh, sempatkan mampir juga ke bukit yang instagramable ini, ya. Aku jamin, kalian tidak akan merasa rugi!</p>
+                                
+                                <p>Dari ketinggian 1.830 meter di atas permukaan laut, kami dapat melihat warna langit yang jingga terkena semburat sinar matahari di balik deretan gunung-gunung yang kokoh. Warna itu kontras sekali dengan perbukitan yang hijau, perkebunan, lembah-lembah yang sangat cantik, dan Kota Takengon yang terlihat kecil dari sini.</p>
+                            </div>
+                            
+                            <div class="text-analysis">
+                                <h4>📝 Analisis:</h4>
+                                <ul>
+                                    <li><strong>Kata Konkret:</strong> bukit, gunung, lembah, perbukitan</li>
+                                    <li><strong>Kalimat Perincian:</strong> "Dari ketinggian 1.830 meter di atas permukaan laut..."</li>
+                                    <li><strong>Panca Indra:</strong> Penglihatan (warna jingga, hijau)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rangkuman -->
+                <div class="content-section" id="desc-summary">
+                    <h2><i class="fas fa-clipboard-check"></i> Rangkuman</h2>
+                    <div class="content-box">
+                        <div class="summary-card">
+                            <h3>🎯 Poin Penting:</h3>
+                            <ul class="summary-list">
+                                <li>Teks deskripsi melukiskan objek agar pembaca seolah-olah merasakan sendiri</li>
+                                <li>Menggunakan kata konkret, kalimat perincian, dan majas personifikasi</li>
+                                <li>Melibatkan panca indra untuk menggambarkan objek secara detail</li>
+                                <li>Bertujuan menciptakan imajinasi pembaca tentang objek yang dideskripsikan</li>
+                            </ul>
+                        </div>
+                        
+                        <button class="complete-section-btn" onclick="markSectionComplete('chapter1')">
+                            <i class="fas fa-check"></i> Selesai Belajar Bab 1
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 2: Puisi Rakyat dan Cerita Fantasi -->
+        <section id="chapter2" class="section">
+            <div class="chapter-header">
+                <button class="back-btn" onclick="showSection('home')">
+                    <i class="fas fa-arrow-left"></i> Kembali
+                </button>
+                <h1>Bab 2: Berkelana di Dunia Imajinasi</h1>
+            </div>
+
+            <div class="learning-content">
+                <!-- Pengantar -->
+                <div class="content-section">
+                    <h2><i class="fas fa-play-circle"></i> Pengantar</h2>
+                    <div class="content-box">
+                        <p>Selamat datang di dunia imajinasi! Di bab ini kita akan menjelajahi dua hal yang sangat menarik: <strong>puisi rakyat</strong> dan <strong>cerita fantasi</strong>. Seperti petualangan ke dunia yang penuh keajaiban dan kata-kata indah!</p>
+                        
+                        <div class="intro-animation">
+                            <div class="floating-elements">
+                                <div class="float-item">📜</div>
+                                <div class="float-item">✨</div>
+                                <div class="float-item">🎭</div>
+                                <div class="float-item">📚</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Puisi Rakyat -->
+                <div class="content-section">
+                    <h2><i class="fas fa-scroll"></i> Puisi Rakyat</h2>
+                    <div class="content-box">
+                        <div class="definition-card">
+                            <h3>📜 Apa itu Puisi Rakyat?</h3>
+                            <p>Puisi rakyat adalah sastra lisan berupa puisi terikat yang berkembang pada masa masyarakat tradisional. Disebut "terikat" karena ada aturan khusus seperti jumlah baris, suku kata, dan rima.</p>
+                        </div>
+
+                        <div class="poetry-types">
+                            <h3>🎨 Jenis-jenis Puisi Rakyat:</h3>
+                            
+                            <div class="type-card">
+                                <h4>1. Pantun</h4>
+                                <div class="poetry-rules">
+                                    <ul>
+                                        <li>Satu bait = 4 baris</li>
+                                        <li>Setiap baris = 8-12 suku kata</li>
+                                        <li>Baris 1-2 = sampiran, baris 3-4 = isi</li>
+                                        <li>Rima: a-b-a-b</li>
+                                    </ul>
+                                </div>
+                                <div class="poetry-example">
+                                    <p><em>Berakit-rakit ke hulu (a)<br>
+                                    Berenang-renang ke tepian (b)<br>
+                                    Bersakit-sakit dahulu (a)<br>
+                                    Bersenang-senang kemudian (b)</em></p>
+                                </div>
+                            </div>
+
+                            <div class="type-card">
+                                <h4>2. Gurindam</h4>
+                                <div class="poetry-rules">
+                                    <ul>
+                                        <li>Satu bait = 2 baris</li>
+                                        <li>Setiap baris = 8-14 suku kata</li>
+                                        <li>Baris 1 = syarat, baris 2 = jawaban</li>
+                                        <li>Rima: a-a</li>
+                                    </ul>
+                                </div>
+                                <div class="poetry-example">
+                                    <p><em>Kurang pikir kurang siasat<br>
+                                    Tentu dirimu kelak tersesat</em></p>
+                                </div>
+                            </div>
+
+                            <div class="type-card">
+                                <h4>3. Mantra</h4>
+                                <div class="poetry-rules">
+                                    <ul>
+                                        <li>Rangkaian kata berirama</li>
+                                        <li>Berhubungan dengan kekuatan gaib</li>
+                                        <li>Mengandung rayuan dan perintah</li>
+                                        <li>Mementingkan keindahan bunyi</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="interactive-pantun">
+                            <h3>🎮 Latihan Membuat Pantun</h3>
+                            <p>Lengkapi pantun berikut dengan memilih kata yang tepat!</p>
+                            <div class="pantun-game">
+                                <div class="pantun-line">
+                                    <span>Buah mangga buah </span>
+                                    <select class="word-choice" data-answer="rambutan">
+                                        <option value="">Pilih...</option>
+                                        <option value="rambutan">rambutan</option>
+                                        <option value="apel">apel</option>
+                                        <option value="jeruk">jeruk</option>
+                                    </select>
+                                </div>
+                                <div class="pantun-line">
+                                    <span>Buah stroberi dalam keranjang</span>
+                                </div>
+                                <div class="pantun-line">
+                                    <span>Rajin belajar rajin </span>
+                                    <select class="word-choice" data-answer="berlatihan">
+                                        <option value="">Pilih...</option>
+                                        <option value="berlatihan">berlatihan</option>
+                                        <option value="bekerja">bekerja</option>
+                                        <option value="bermain">bermain</option>
+                                    </select>
+                                </div>
+                                <div class="pantun-line">
+                                    <span>Pasti masa depan gemilang</span>
+                                </div>
+                            </div>
+                            <button class="check-pantun-btn" onclick="checkPantun()">Periksa Jawaban</button>
+                            <div class="pantun-feedback" id="pantunFeedback"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cerita Fantasi -->
+                <div class="content-section">
+                    <h2><i class="fas fa-dragon"></i> Cerita Fantasi</h2>
+                    <div class="content-box">
+                        <div class="definition-card">
+                            <h3>✨ Apa itu Cerita Fantasi?</h3>
+                            <p>Cerita fantasi adalah cerita yang bersifat khayalan atau imajinatif. Tokoh-tokohnya bisa memiliki kekuatan super, seperti dewa-dewi, peri, atau manusia dengan kesaktian yang tidak ada dalam kehidupan nyata.</p>
+                        </div>
+
+                        <div class="story-elements">
+                            <h3>🏗️ Unsur-unsur Cerita Fantasi:</h3>
+                            
+                            <div class="element-grid">
+                                <div class="element-item">
+                                    <i class="fas fa-user"></i>
+                                    <h4>Tokoh</h4>
+                                    <p><strong>Protagonis:</strong> Tokoh utama yang baik<br>
+                                    <strong>Antagonis:</strong> Tokoh yang menentang</p>
+                                </div>
+                                
+                                <div class="element-item">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                    <h4>Alur</h4>
+                                    <p><strong>Awal:</strong> Pengenalan masalah<br>
+                                    <strong>Tengah:</strong> Klimaks konflik<br>
+                                    <strong>Akhir:</strong> Penyelesaian</p>
+                                </div>
+                                
+                                <div class="element-item">
+                                    <i class="fas fa-globe"></i>
+                                    <h4>Latar</h4>
+                                    <p>Tempat, waktu, dan suasana cerita (bisa dunia khayalan)</p>
+                                </div>
+                                
+                                <div class="element-item">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <h4>Tema</h4>
+                                    <p>Pesan atau amanat yang ingin disampaikan penulis</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="story-structure">
+                            <h3>📈 Alur Cerita:</h3>
+                            <div class="plot-diagram">
+                                <div class="plot-point" data-stage="exposition">
+                                    <div class="plot-dot"></div>
+                                    <span>Eksposisi</span>
+                                </div>
+                                <div class="plot-line"></div>
+                                <div class="plot-point" data-stage="conflict">
+                                    <div class="plot-dot"></div>
+                                    <span>Konflik</span>
+                                </div>
+                                <div class="plot-line"></div>
+                                <div class="plot-point" data-stage="climax">
+                                    <div class="plot-dot"></div>
+                                    <span>Klimaks</span>
+                                </div>
+                                <div class="plot-line"></div>
+                                <div class="plot-point" data-stage="resolution">
+                                    <div class="plot-dot"></div>
+                                    <span>Resolusi</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="interactive-story">
+                            <h3>🎮 Analisis Cerita</h3>
+                            <p>Baca cerita pendek berikut dan tentukan unsur-unsurnya!</p>
+                            <div class="mini-story">
+                                <p><em>Di sebuah hutan ajaib, hiduplah seorang peri muda bernama Luna. Suatu hari, Luna menemukan bahwa sumber mata air ajaib di hutannya mulai mengering. Tanpa air itu, semua tanaman di hutan akan mati. Luna harus melawan naga jahat yang mencuri mata air tersebut. Dengan bantuan teman-temannya, Luna berhasil mengalahkan naga dan mengembalikan mata air ke tempatnya.</em></p>
+                            </div>
+                            
+                            <div class="story-analysis-game">
+                                <div class="analysis-question">
+                                    <p>Siapa protagonis dalam cerita ini?</p>
+                                    <div class="options">
+                                        <button class="option-btn" data-correct="true">Luna</button>
+                                        <button class="option-btn" data-correct="false">Naga</button>
+                                        <button class="option-btn" data-correct="false">Teman-teman Luna</button>
+                                    </div>
+                                </div>
+                                <div class="analysis-feedback" id="storyAnalysisFeedback"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rangkuman -->
+                <div class="content-section">
+                    <h2><i class="fas fa-clipboard-check"></i> Rangkuman</h2>
+                    <div class="content-box">
+                        <div class="summary-card">
+                            <h3>🎯 Poin Penting:</h3>
+                            <ul class="summary-list">
+                                <li><strong>Puisi Rakyat:</strong> Pantun (4 baris, a-b-a-b), Gurindam (2 baris, a-a), Mantra (kekuatan gaib)</li>
+                                <li><strong>Cerita Fantasi:</strong> Tokoh (protagonis/antagonis), Alur (awal-tengah-akhir), Latar (tempat/waktu), Tema (pesan)</li>
+                                <li>Puisi rakyat diwariskan turun-temurun dan memiliki aturan tertentu</li>
+                                <li>Cerita fantasi menggunakan tokoh dan latar yang tidak ada dalam dunia nyata</li>
+                            </ul>
+                        </div>
+                        
+                        <button class="complete-section-btn" onclick="markSectionComplete('chapter2')">
+                            <i class="fas fa-check"></i> Selesai Belajar Bab 2
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 3: Teks Prosedur -->
+        <section id="chapter3" class="section">
+            <div class="chapter-header">
+                <button class="back-btn" onclick="showSection('home')">
+                    <i class="fas fa-arrow-left"></i> Kembali
+                </button>
+                <h1>Bab 3: Hal yang Baik bagi Tubuh - Teks Prosedur</h1>
+            </div>
+
+            <div class="learning-content">
+                <!-- Pengantar -->
+                <div class="content-section">
+                    <h2><i class="fas fa-play-circle"></i> Pengantar</h2>
+                    <div class="content-box">
+                        <p>Hai teman-teman! Pernahkah kalian mengikuti resep masakan atau petunjuk permainan? Nah, di bab ini kita akan belajar tentang <strong>teks prosedur</strong> - teks yang memberikan langkah-langkah untuk melakukan sesuatu. Yuk, kita pelajari sambil membahas cara hidup sehat!</p>
+                        
+                        <div class="health-icons">
+                            <div class="health-item">🥗</div>
+                            <div class="health-item">🏃‍♀️</div>
+                            <div class="health-item">💧</div>
+                            <div class="health-item">😴</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pengertian -->
+                <div class="content-section">
+                    <h2><i class="fas fa-lightbulb"></i> Apa itu Teks Prosedur?</h2>
+                    <div class="content-box">
+                        <div class="definition-card">
+                            <h3>🎯 Definisi</h3>
+                            <p><strong>Teks prosedur</strong> adalah teks yang memberikan petunjuk, panduan, atau instruksi untuk melakukan sesuatu secara tepat dan berurutan.</p>
+                        </div>
+
+                        <div class="procedure-vs-tips">
+                            <h3>🤔 Bedanya dengan Tips:</h3>
+                            <div class="comparison">
+                                <div class="compare-item">
+                                    <h4>Teks Prosedur</h4>
+                                    <ul>
+                                        <li>Ada urutan yang harus diikuti</li>
+                                        <li>Langkah-langkah runtut</li>
+                                        <li>Jika tidak berurutan, hasil tidak optimal</li>
+                                    </ul>
+                                </div>
+                                <div class="compare-item">
+                                    <h4>Tips</h4>
+                                    <ul>
+                                        <li>Saran-saran praktis</li>
+                                        <li>Tidak harus berurutan</li>
+                                        <li>Bisa dipilih sesuai kebutuhan</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="procedure-functions">
+                            <h3>🎯 Tujuan Teks Prosedur:</h3>
+                            <div class="function-grid">
+                                <div class="function-item">
+                                    <i class="fas fa-hand-point-right"></i>
+                                    <span>Mengajak</span>
+                                </div>
+                                <div class="function-item">
+                                    <i class="fas fa-exclamation"></i>
+                                    <span>Memerintah</span>
+                                </div>
+                                <div class="function-item">
+                                    <i class="fas fa-ban"></i>
+                                    <span>Melarang</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Struktur -->
+                <div class="content-section">
+                    <h2><i class="fas fa-building"></i> Struktur Teks Prosedur</h2>
+                    <div class="content-box">
+                        <div class="structure-diagram">
+                            <div class="structure-item">
+                                <div class="structure-number">1</div>
+                                <h4>Pendahuluan</h4>
+                                <p>Menjelaskan tujuan dan manfaat kegiatan</p>
+                            </div>
+                            <div class="structure-arrow">↓</div>
+                            <div class="structure-item">
+                                <div class="structure-number">2</div>
+                                <h4>Alat dan Bahan</h4>
+                                <p>Daftar yang diperlukan dengan ukuran jelas</p>
+                            </div>
+                            <div class="structure-arrow">↓</div>
+                            <div class="structure-item">
+                                <div class="structure-number">3</div>
+                                <h4>Langkah-langkah</h4>
+                                <p>Cara melakukan secara berurutan</p>
+                            </div>
+                            <div class="structure-arrow">↓</div>
+                            <div class="structure-item">
+                                <div class="structure-number">4</div>
+                                <h4>Penutup (Opsional)</h4>
+                                <p>Kesimpulan atau ajakan ulang</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ciri Kebahasaan -->
+                <div class="content-section">
+                    <h2><i class="fas fa-language"></i> Ciri Kebahasaan</h2>
+                    <div class="content-box">
+                        <div class="language-features">
+                            <div class="feature-card">
+                                <h3>1. Kalimat Perintah</h3>
+                                <p>Menggunakan kata kerja aktif, sering diakhiri -lah</p>
+                                <div class="examples">
+                                    <span class="example">Cuci</span><span class="highlight">lah</span><span class="example"> tangan</span>
+                                    <span class="example">Aduk</span><span class="highlight">lah</span><span class="example"> adonan</span>
+                                </div>
+                            </div>
+
+                            <div class="feature-card">
+                                <h3>2. Kalimat Larangan</h3>
+                                <p>Menggunakan kata "jangan", "hindari"</p>
+                                <div class="examples">
+                                    <span class="example"><span class="highlight">Jangan</span> lupa minum air</span>
+                                    <span class="example"><span class="highlight">Hindari</span> makanan berlemak</span>
+                                </div>
+                            </div>
+
+                            <div class="feature-card">
+                                <h3>3. Kata Keterangan</h3>
+                                <div class="adverb-types">
+                                    <div class="adverb-type">
+                                        <h4>Cara:</h4>
+                                        <span>dengan hati-hati, sampai bersih</span>
+                                    </div>
+                                    <div class="adverb-type">
+                                        <h4>Waktu:</h4>
+                                        <span>selama 5 menit, setelah itu</span>
+                                    </div>
+                                    <div class="adverb-type">
+                                        <h4>Alat:</h4>
+                                        <span>dengan blender, menggunakan sendok</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="feature-card">
+                                <h3>4. Kalimat Inversi</h3>
+                                <p>Predikat di depan subjek</p>
+                                <div class="examples">
+                                    <span class="example"><span class="highlight">Ambillah</span> (P) <span class="highlight">dua buku</span> (S)</span>
+                                    <span class="example"><span class="highlight">Peganglah</span> (P) <span class="highlight">pinggiran kursi</span> (S)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="interactive-language">
+                            <h3>🎮 Latihan Mengenali Kalimat</h3>
+                            <p>Tentukan jenis kalimat berikut!</p>
+                            <div class="sentence-game">
+                                <div class="sentence-item">
+                                    <p>"Cuci buah sampai bersih"</p>
+                                    <div class="sentence-options">
+                                        <button class="option-btn" data-correct="true">Kalimat Perintah</button>
+                                        <button class="option-btn" data-correct="false">Kalimat Larangan</button>
+                                    </div>
+                                </div>
+                                <div class="sentence-item">
+                                    <p>"Jangan lupa minum air putih"</p>
+                                    <div class="sentence-options">
+                                        <button class="option-btn" data-correct="false">Kalimat Perintah</button>
+                                        <button class="option-btn" data-correct="true">Kalimat Larangan</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sentence-feedback" id="sentenceFeedback"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contoh -->
+                <div class="content-section">
+                    <h2><i class="fas fa-file-alt"></i> Contoh Teks Prosedur</h2>
+                    <div class="content-box">
+                        <div class="example-procedure">
+                            <h3>🥤 Cara Membuat Es Kelapa Jeruk</h3>
+                            
+                            <div class="procedure-section">
+                                <h4>Bahan:</h4>
+                                <ul>
+                                    <li>1 buah kelapa muda segar</li>
+                                    <li>2 buah jeruk nipis</li>
+                                    <li>Gula pasir secukupnya</li>
+                                    <li>Es batu</li>
+                                </ul>
+                            </div>
+
+                            <div class="procedure-section">
+                                <h4>Langkah-langkah:</h4>
+                                <ol>
+                                    <li>Belah kelapa, lalu ambil air serta daging buahnya.</li>
+                                    <li>Cucilah jeruk nipis hingga bersih, belah dua melintang, lalu peras airnya.</li>
+                                    <li>Ambil wadah, lalu tuangi dengan air kelapa muda.</li>
+                                    <li>Tambahkan gula pasir secukupnya, aduk hingga larut.</li>
+                                    <li>Masukkan air perasan jeruk nipis, lalu aduk secara merata.</li>
+                                    <li>Ambil gelas saji, isi dengan daging kelapa dan es batu.</li>
+                                    <li>Tuangi dengan campuran air kelapa dan siap disajikan.</li>
+                                </ol>
+                            </div>
+
+                            <div class="procedure-analysis">
+                                <h4>📝 Analisis Kebahasaan:</h4>
+                                <div class="analysis-grid">
+                                    <div class="analysis-item">
+                                        <strong>Kalimat Perintah:</strong> "Belah kelapa", "Cucilah jeruk"
+                                    </div>
+                                    <div class="analysis-item">
+                                        <strong>Kata Keterangan:</strong> "hingga bersih", "secara merata"
+                                    </div>
+                                    <div class="analysis-item">
+                                        <strong>Urutan:</strong> Menggunakan nomor 1, 2, 3, dst.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rangkuman -->
+                <div class="content-section">
+                    <h2><i class="fas fa-clipboard-check"></i> Rangkuman</h2>
+                    <div class="content-box">
+                        <div class="summary-card">
+                            <h3>🎯 Poin Penting:</h3>
+                            <ul class="summary-list">
+                                <li>Teks prosedur memberikan langkah-langkah untuk melakukan sesuatu</li>
+                                <li>Struktur: Pendahuluan → Alat/Bahan → Langkah-langkah → Penutup</li>
+                                <li>Menggunakan kalimat perintah, larangan, dan kata keterangan</li>
+                                <li>Berbeda dengan tips karena harus dilakukan secara berurutan</li>
+                                <li>Tujuan: mengajak, memerintah, atau melarang pembaca</li>
+                            </ul>
+                        </div>
+                        
+                        <button class="complete-section-btn" onclick="markSectionComplete('chapter3')">
+                            <i class="fas fa-check"></i> Selesai Belajar Bab 3
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="section">
+            <div class="chapter-header">
+                <button class="back-btn" onclick="showSection('home')">
+                    <i class="fas fa-arrow-left"></i> Kembali
+                </button>
+                <h1>Kuis Evaluasi - Bahasa Indonesia Kelas VII</h1>
+            </div>
+
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <div class="quiz-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="quizProgress"></div>
+                        </div>
+                        <span class="progress-text">Soal <span id="currentQuestion">1</span> dari <span id="totalQuestions">20</span></span>
+                    </div>
+                    <div class="quiz-timer">
+                        <i class="fas fa-clock"></i>
+                        <span id="timer">15:00</span>
+                    </div>
+                </div>
+
+                <div class="quiz-content">
+                    <div class="question-container" id="questionContainer">
+                        <!-- Questions will be loaded here by JavaScript -->
+                    </div>
+
+                    <div class="quiz-navigation">
+                        <button id="prevBtn" class="nav-btn" onclick="previousQuestion()" disabled>
+                            <i class="fas fa-chevron-left"></i> Sebelumnya
+                        </button>
+                        <button id="nextBtn" class="nav-btn" onclick="nextQuestion()">
+                            Selanjutnya <i class="fas fa-chevron-right"></i>
+                        </button>
+                        <button id="submitBtn" class="submit-btn" onclick="submitQuiz()" style="display: none;">
+                            <i class="fas fa-check"></i> Selesai
+                        </button>
+                    </div>
+                </div>
+
+                <div class="quiz-result" id="quizResult" style="display: none;">
+                    <div class="result-card">
+                        <h2>🎉 Hasil Kuis</h2>
+                        <div class="score-display">
+                            <div class="score-circle">
+                                <span id="finalScore">0</span>
+                                <small>/100</small>
+                            </div>
+                        </div>
+                        <div class="result-stats">
+                            <div class="stat">
+                                <span class="stat-value" id="correctAnswers">0</span>
+                                <span class="stat-label">Benar</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value" id="wrongAnswers">0</span>
+                                <span class="stat-label">Salah</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value" id="quizTime">0</span>
+                                <span class="stat-label">Waktu</span>
+                            </div>
+                        </div>
+                        <div class="result-actions">
+                            <button class="review-btn" onclick="reviewAnswers()">
+                                <i class="fas fa-eye"></i> Lihat Pembahasan
+                            </button>
+                            <button class="retry-btn" onclick="retakeQuiz()">
+                                <i class="fas fa-redo"></i> Ulangi Kuis
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quiz-review" id="quizReview" style="display: none;">
+                    <h2>📝 Pembahasan Jawaban</h2>
+                    <div id="reviewContent">
+                        <!-- Review content will be loaded here -->
+                    </div>
+                    <button class="back-to-result-btn" onclick="backToResult()">
+                        <i class="fas fa-arrow-left"></i> Kembali ke Hasil
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
